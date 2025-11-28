@@ -11,10 +11,7 @@ DB_PATH = Path(__file__).parent / "sic.db"
 app = FastAPI(title="SIC Backend", version="0.2.0")
 
 # Allow your Next.js app to talk to this backend
-origins = [
-    "http://localhost:3000",
-    "http://127.0.0.1:3000",
-]
+origins = ["*"]
 
 app.add_middleware(
     CORSMiddleware,
